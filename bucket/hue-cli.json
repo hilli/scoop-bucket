@@ -1,19 +1,19 @@
 {
-    "version": "0.0.1",
+    "version": "0.0.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hilli/go-hue-cli/releases/download/v0.0.1/hue-cli_0.0.1_windows_amd64.zip",
+            "url": "https://github.com/hilli/go-hue-cli/releases/download/v0.0.2/hue-cli_0.0.2_windows_amd64.zip",
             "bin": [
                 "hue-cli.exe"
             ],
-            "hash": "61292064107c9662832b7a016440870b956fe9e65664f4c31fbd5d84353cd41f"
+            "hash": "753a61aa7edb7d1e3e3d41f87fea8b31bb71015a6edeb110c0fb9cc9d71ac01d"
         },
         "arm64": {
-            "url": "https://github.com/hilli/go-hue-cli/releases/download/v0.0.1/hue-cli_0.0.1_windows_arm64.zip",
+            "url": "https://github.com/hilli/go-hue-cli/releases/download/v0.0.2/hue-cli_0.0.2_windows_arm64.zip",
             "bin": [
                 "hue-cli.exe"
             ],
-            "hash": "3a95dd5a3648af5796a49309af22b844bcf41d0cfa97b99e5b2263b42b530076"
+            "hash": "7f34f8e66f498dd0ecca542560d85ef5f3f39b4eda561e576f999cf6ef934a91"
         }
     },
     "homepage": "https://github.com/hilli/go-hue-cli",
